@@ -13,7 +13,7 @@ namespace Reflex.Extensions
             {
                 return sceneContainer;
             }
-
+            return Container.RootContainer;
             throw new Exception($"Scene '{scene.name}' does not have a container, make sure it has a SceneScope component");
         }
     }

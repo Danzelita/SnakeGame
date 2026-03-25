@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b267cb4777d54eb598c6dab3a6bf12f9, type: 3}
+  m_Name: StarterPopup
+  m_EditorClassIdentifier: 
+  Type: StarterPopup
+  PrefabSettings:
+    AssetKey: StarterPopup
+    Capacity: 1
+    BehaviourOnCapacityReached: 3
+    DespawnType: 0
